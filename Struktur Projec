@@ -1,0 +1,44 @@
+Berikut adalah prompt yang bisa langsung Anda gunakan di **ChatGPT Projects/Canvas** untuk menghasilkan proyek website lengkap:
+
+---
+
+# Prompt Project
+
+**Judul Project:**
+**TeleNurseCare – Website Teknologi Keperawatan Telemedicine**
+
+## Tugas
+
+Buatkan **project website lengkap** menggunakan **HTML5, CSS3, JavaScript, Bootstrap 5**, dan **Font Awesome**.
+
+Website harus **responsif**, modern, profesional, dan siap di-upload ke **GitHub Pages**.
+
+Gunakan isi dari makalah yang telah saya upload mengenai:
+
+**"Metodologi Penerapan Telemedicine/Telehealth pada Asuhan Keperawatan Pasien Diabetes dengan Terapi Insulin."**
+
+Gunakan juga video edukasi yang telah saya upload sebagai halaman Video Edukasi.
+
+---
+
+## Struktur Project
+
+```text
+TeleNurseCare/
+│
+├── index.html
+├── about.html
+├── services.html
+├── education.html
+├── article.html
+├── video.html
+├── contact.html
+├── faq.html
+│
+├── assets/
+│   ├── css/
+│   │      style.css
+│   ├── js/
+│   │      script.js
+│   ├──
+```
